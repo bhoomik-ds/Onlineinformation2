@@ -154,6 +154,8 @@
     margin-right: 0 !important;
     max-width: 100% !important;
     box-sizing: border-box !important;
+    pointer-events: auto;
+    cursor: pointer;
   }
 
   /* Allow flex children to shrink so no overflow from min-width */
@@ -248,4 +250,19 @@
     margin-top: 6px !important;
     white-space: nowrap !important;
   }
+}
+
+/* 🔗 Notification link styling */
+.notification-link {
+  color: #004d99;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+  transition: color 0.2s ease;
+}
+
+.notification-link:hover {
+  color: #007bff;
+  text-decoration: underline;
+  cursor: pointer;
 }

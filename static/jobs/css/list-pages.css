@@ -154,6 +154,10 @@
     color: #1e3c72;
     margin-bottom: 1rem;
 }
+.notification-card {
+  pointer-events: auto;
+  cursor: pointer;
+}
 
 /* Animations */
 @keyframes fadeInUp {

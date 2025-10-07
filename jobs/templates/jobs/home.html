@@ -49,7 +49,10 @@
           {% for notification in notifications %}
             <li style="margin-bottom:0.7rem;">
               <div style="color:#004d99; display:block; padding:0.4rem 0.7rem; border-radius:6px; border:2px solid #000;">
-                <span style="color:#ffcc00;font-weight:bold;">&gt;&gt;</span> {{ notification.title }}<br>
+                <a href="{{ notification.url }}" class="notification-link" target="_blank" rel="noopener">
+                    <span style="color:#ffcc00;font-weight:bold;">&gt;&gt;</span> {{ notification.title }}
+                    </a>
+
                 <span style="font-size:0.95rem; color:#222;">{{ notification.content }}</span>
               </div>
             </li>

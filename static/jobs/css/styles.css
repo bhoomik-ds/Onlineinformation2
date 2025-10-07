@@ -137,6 +137,9 @@ header .search-bar button:hover {
   border-radius: 8px;
   box-shadow: 0 2px 8px rgba(0,0,0,0.06);
   margin-bottom: 16px;
+  pointer-events: auto;
+  cursor: pointer;
+
 }
 
 /* Utility for links containing images */
@@ -183,6 +186,8 @@ a img.img-responsive {
   border-radius: 5px;
   margin-bottom: 15px;
   display: inline-block;
+  pointer-events: auto; /* Ensure it's clickable */
+  cursor: pointer;
 }
 
 /* Footer Styles */
